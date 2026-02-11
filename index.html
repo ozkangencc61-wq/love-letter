@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Sevgililer Günümüz Kutlu Olsun 💛</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg,#1b1b1b,#3a0f2d);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Sarı kalp animasyonu */
+.heart{
+    position:fixed;
+    font-size:20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(100vh) scale(0.5);opacity:0}
+    50%{opacity:1}
+    100%{transform:translateY(-10vh) scale(1.3);opacity:0}
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    margin-top:80px;
+    background:rgba(0,0,0,0.55);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 40px rgba(255,215,0,0.3);
+    line-height:1.8;
+    font-size:20px;
+}
+
+h1{
+    text-align:center;
+    color:#ffd700;
+    font-size:42px;
+}
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    font-size:22px;
+    color:#ffd700;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Sevgililer Günümüz Kutlu Olsun 💛</h1>
+
+<p>
+Merhaba Derya, şu an bunu sana yaparken sen bana tam olarak mesaj gönderdin ama notuma devam edeceğim.
+Seni ben sevgilim olarak görüyorum ve 14 Şubat’ı boş geçmeni istemiyorum.
+O yüzden bu notu yazmak istedim. Belki sevmeyeceksin, belki alay edeceksin ama yine de yazmak istedim.
+</p>
+
+<p>
+Sevgililer günümüz kutlu olsun güzelim. Bir hayat boyunca birlikte devam edelim bunu istiyorum.
+Seni seviyorum güzellik. Senin de karşılıklı olduğunu düşünüyorum.
+Belki imkansız olabilirdik ama her tesadüf bize bir imkan yarattı ve ben bu şansı devam ettirmek istiyorum.
+</p>
+
+<p>
+Normalde sevgili yapma kafasında değildim ama seninle tanışana kadar…
+Şu an tek istediğim şeylerden biri bana gerçek kendini göstermen.
+Çünkü seni merak ediyorum ve seninle daha ileriyi görmek istiyorum.
+</p>
+
+<p>
+Umarım sen de benimle daha ileriyi görmek istiyorsundur.
+Sevdiğin insanın gitmesi insana koyar… Benim de sevdiğim insanlar hayatımdan gitti.
+Ama senin için iyi bir sevgili olacağıma inanıyorum ve buna hazırım.
+</p>
+
+<p>
+Sana baktığımda gözlerini gördüğüm an sana tekrar aşık oluyorum.
+Bu notu okuyup okumadığını bilmiyorum ama umarım canını sıkmamışımdır. 💛
+</p>
+
+<div class="footer">
+Seni seviyorum Derya 💛
+</div>
+</div>
+
+<script>
+function createHeart(){
+  const heart=document.createElement("div");
+  heart.className="heart";
+  heart.innerHTML="💛";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.animationDuration=3+Math.random()*5+"s";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),8000);
+}
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
